@@ -1,2 +1,2 @@
-# EmpAttend
-Employee Attendance Monitoring System
+# EmployeeManagementSystem
+Employee Management System
